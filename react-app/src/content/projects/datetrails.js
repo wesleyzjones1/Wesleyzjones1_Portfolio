@@ -3,9 +3,9 @@ export default {
   title: 'DateTrails',
   tagline: 'Date night, mapped out.',
   summary:
-    'An app for planning dates as multi-stop itineraries, mapped from start to finish. Each date is a trail of chapters (dinner somewhere warm, a walk, dessert) that you can browse near you, build yourself, and then follow one stop at a time. Designed and built solo with Flutter and Supabase, launching on iPhone and Android.',
+    'An app for planning dates as multi-stop itineraries, mapped from start to finish. Each date is a trail of chapters (dinner somewhere warm, a walk, dessert) that you can browse near you, build yourself, and then follow one stop at a time. Designed and built solo with Flutter and Supabase. Out now on the App Store for iPhone, with Android coming soon.',
 
-  status: 'coming-soon',
+  status: 'live',
   hero: true,
   year: '2025 – 2026',
   role: 'Founder, designer and sole engineer',
@@ -13,7 +13,7 @@ export default {
 
   tech: ['Flutter', 'Dart', 'Riverpod', 'Supabase', 'PostgreSQL', 'Edge Functions', 'Google Maps', 'RevenueCat', 'AdMob', 'Sentry', 'Cloudflare Pages', 'GitHub Actions'],
   logo: 'projects/datetrails-mark.svg',
-  /** The DateTrails header banner (from public/dateTrails_header.png), at its own wide shape. */
+  /** The banner, built from datetrails.com's hero (its map, phones, heart mark and type), at its own wide shape. */
   cover: 'projects/datetrails/cover.webp',
   coverFit: 'natural',
   coverSize: [2080, 892],
@@ -26,7 +26,7 @@ export default {
     alt: 'DateTrails: Date night, mapped out. Three phones showing the map of Los Angeles, the dates feed and a date in Old Pasadena.',
   },
   appIcon: 'projects/datetrails/app-icon.webp',
-  // The screenshots below come from datetrails.com.
+  // The screenshots, app icon and banner come from datetrails.com (docs/assets in the DateTrails repo).
   /** The app-store screenshots, in the order the app is used. */
   screensStyle: 'store',
   screens: [
@@ -50,7 +50,11 @@ export default {
   embedPosition: 'end', // a marketing site, not a demo, so it follows the write-up
   embedEyebrow: 'The site',
   embedTitle: 'datetrails.com',
-  storeBadges: true,
+  /** Listing URLs; a store without one shows a "coming soon" badge. ct names the campaign in App Store Connect's analytics. */
+  storeBadges: {
+    appStore: 'https://apps.apple.com/us/app/datetrails/id6813252945?ct=portfolio&mt=8',
+    googlePlay: null, // coming soon
+  },
 
   metrics: [
     { value: '90k+', label: 'lines of Dart' },
@@ -139,7 +143,7 @@ export default {
     {
       heading: 'Status',
       body: [
-        'DateTrails is launching on iPhone and Android: free to use, with an optional Premium subscription, for adults 18 and over. datetrails.com has the product tour, FAQ, privacy policy, terms, and the contact and account-deletion pages. The repository is private while it is being released; I am happy to walk through the code and architecture in an interview.',
+        'DateTrails launched on the App Store for iPhone in October 2026, and the Android version is coming soon to Google Play. It is free to use, with an optional Premium subscription, for adults 18 and over. datetrails.com has the product tour, FAQ, privacy policy, terms, and the contact and account-deletion pages. The repository is private; I am happy to walk through the code and architecture in an interview.',
       ],
     },
   ],

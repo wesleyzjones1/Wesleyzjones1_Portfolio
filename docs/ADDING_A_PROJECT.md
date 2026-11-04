@@ -42,7 +42,7 @@ Everything else is optional and can be deleted:
 | `sections` | Case-study sections: `{ heading, body: [paragraphs], bullets: [items] }`. |
 | `comparisons` | Before/after image pairs: `{ title, caption, before, after }` with paths inside `react-app/public`. Rendered side by side above the overview. `comparisonsNote` adds a one-line note under the heading. |
 | `gallery` | Captioned screenshots: `{ src, caption, alt }`. Rendered as a responsive grid after the write-up. |
-| `storeBadges` | `true` shows "coming soon" App Store and Google Play badges. |
+| `storeBadges` | `{ appStore, googlePlay }`: each store's listing URL. A store with a URL gets a link badge (Apple's own badge for the App Store); one without shows a dimmed "coming soon" badge. |
 
 ## 2. Register it
 

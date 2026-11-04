@@ -55,7 +55,7 @@ function Detail({ project }) {
                   </a>
                 ))}
               </div>
-              {project.storeBadges && <div style={{ marginTop: 16 }}><StoreBadges /></div>}
+              {project.storeBadges && <div style={{ marginTop: 16 }}><StoreBadges stores={project.storeBadges} /></div>}
 
               {repoInfo && (
                 <div className="repo-strip">

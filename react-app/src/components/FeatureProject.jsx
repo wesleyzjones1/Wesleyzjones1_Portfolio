@@ -57,7 +57,7 @@ export default function FeatureProject({ project }) {
             <Link to={`/projects/${project.slug}`} className="btn btn--primary">Read the case study <ArrowRight size={15} /></Link>
             {link && <a className="btn" href={link.url} target="_blank" rel="noopener noreferrer">{link.label} <ArrowUpRight size={14} /></a>}
           </div>
-          {project.storeBadges && <StoreBadges />}
+          {project.storeBadges && <StoreBadges stores={project.storeBadges} />}
         </div>
       </div>
     </article>

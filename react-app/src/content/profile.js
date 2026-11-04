@@ -37,7 +37,7 @@ export const profile = {
     items: [
       {
         title: 'I finish products',
-        body: 'Ideas are easy to start and hard to finish. I see projects through to a polished product people can actually use, like DateTrails, which I took from first sketch to launch-ready on my own.',
+        body: 'Ideas are easy to start and hard to finish. I see projects through to a polished product people can actually use, like DateTrails, which I took from first sketch to the App Store on my own.',
         proof: { label: 'See DateTrails', to: '/projects/datetrails' },
       },
       {
