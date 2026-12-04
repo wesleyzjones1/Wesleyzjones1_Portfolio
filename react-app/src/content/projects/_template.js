@@ -28,7 +28,7 @@ export default {
   // screens: [                       // optional; phone screens shown in a grid right after the overview
   //   { src: 'projects/my-project/screen.webp', kicker: 'Discover', caption: 'What this screen does.' },
   // ],
-  // featurePhoto: { srcSet: [['projects/my-project/banner-1040.webp', 1040], ['projects/my-project/banner.webp', 2080]], width: 2080, height: 892, alt: '' }, // hero project only
+  // featurePhoto: { srcSet: [['projects/my-project/banner-1024.webp', 1024], ['projects/my-project/banner.webp', 2048]], width: 2048, height: 1000, alt: '' }, // hero project only
   // appIcon: 'projects/my-project/app-icon.webp', // hero project only; square
   // screensStyle: 'store',            // optional; set when `screens` are app-store screenshots
   // mark: MyAnim,                    // optional 26px animated mark, see components/animations

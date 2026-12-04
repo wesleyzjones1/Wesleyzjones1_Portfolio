@@ -42,7 +42,7 @@ export const profile = {
       },
       {
         title: 'I test what I ship',
-        body: 'Reliable beats fast. DateTrails runs 5,600+ automated tests and TradeLab 900+, so a new feature can’t quietly break an old one.',
+        body: 'Reliable beats fast. DateTrails runs 9,100+ automated tests and TradeLab 900+, so a new feature can’t quietly break an old one.',
         proof: { label: 'See TradeLab', to: '/projects/tradelab' },
       },
       {
